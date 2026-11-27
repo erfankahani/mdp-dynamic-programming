@@ -1,6 +1,6 @@
 # Markov Decision Processes — Policy Iteration & Value Iteration
 
-**Artificial Intelligence course · Homework 6 · Erfan Kahani**
+**Artificial Intelligence course · Project 6 · Erfan Kahani**
 
 Two projects that solve **Markov Decision Processes (MDPs)** with **dynamic programming**. Each part has its own notebook, explanations, experiments and results.
 
